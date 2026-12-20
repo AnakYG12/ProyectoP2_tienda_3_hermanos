@@ -6,39 +6,39 @@
 <meta name="description" content="Tienda 3 Hermanos: catálogo, precios, promociones, horarios, ubicación, contacto y formularios.">
 <meta name="author" content="Proyecto académico - Fundamentos de Sistemas Web">
 <title>Catálogo | Tienda 3 Hermanos</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Outfit:wght@400;500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.46.0/dist/tabler-icons.min.css">
 <link rel="stylesheet" href="css/estilos.css">
-<link rel="stylesheet" href="css/menu.css">
-<link rel="stylesheet" href="css/tablas.css">
-<link rel="stylesheet" href="css/formularios.css">
-<link rel="stylesheet" href="css/multimedia.css">
 </head>
 <body>
-    <header>
-        <h1>Tienda 3 Hermanos</h1>
-        <input type="checkbox" id="menu-toggle" aria-label="Abrir menú">
-        <label for="menu-toggle" class="boton-menu">Menú</label>
+    <header class="encabezado">
+        <h1 class="logo"><img src="imagenes/logo.png" alt="Logo de Tienda 3 Hermanos"> Tienda 3 Hermanos</h1>
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="boton-menu"><i class="ti ti-menu-2" aria-hidden="true"></i> Menú</label>
+
         <nav aria-label="Navegación principal">
-            <a href="index.html">Inicio</a>
-            <a href="nosotros.html">Nosotros</a>
-            <a href="catalogo.html" class="actual" aria-current="page">Catálogo</a>
-            <a href="promociones.html">Promociones</a>
-            <a href="horarios.html">Horarios</a>
-            <a href="ubicacion.html">Ubicación</a>
-            <a href="pedido.html">Realizar pedido</a>
-            <a href="contacto.html">Contacto</a>
-            <a href="multimedia.html">Multimedia</a>
-            <a href="aprendizaje.html">Etiquetas HTML</a>
+            <a href="index.html"><i class="ti ti-building-store icono-menu" aria-hidden="true"></i> Inicio</a> |
+            <a href="nosotros.html"><i class="ti ti-users-group icono-menu" aria-hidden="true"></i> Nosotros</a> |
+            <a href="catalogo.html" class="actual"><i class="ti ti-basket icono-menu" aria-hidden="true"></i> Catálogo</a> |
+            <a href="promociones.html"><i class="ti ti-discount-2 icono-menu" aria-hidden="true"></i> Promociones</a> |
+            <a href="horarios.html"><i class="ti ti-clock-hour-4 icono-menu" aria-hidden="true"></i> Horarios</a> |
+            <a href="ubicacion.html"><i class="ti ti-map-2 icono-menu" aria-hidden="true"></i> Ubicación</a> |
+            <a href="pedido.html"><i class="ti ti-shopping-cart-plus icono-menu" aria-hidden="true"></i> Realizar pedido</a> |
+            <a href="contacto.html"><i class="ti ti-messages icono-menu" aria-hidden="true"></i> Contacto</a> |
+            <a href="multimedia.html"><i class="ti ti-photo-video icono-menu" aria-hidden="true"></i> Multimedia</a> |
+            <a href="aprendizaje.html"><i class="ti ti-book icono-menu" aria-hidden="true"></i> Etiquetas HTML</a>
         </nav>
+        <hr>
     </header>
 
     <main>
         <section id="catalogo">
-            <h2>Catálogo de productos</h2>
+            <h2><i class="ti ti-basket icono-titulo" aria-hidden="true"></i> Catálogo de productos</h2>
             <p>Consulta la <strong>tabla de productos</strong> organizada en filas y columnas.</p>
-            <table>
+            <div class="tabla-contenedor"><table border="1" cellpadding="8" cellspacing="0">
                 <caption>Tabla 1. Catálogo de referencia de Tienda 3 Hermanos (USD)</caption>
                 <thead>
-                    <tr><th scope="col">Código</th><th scope="col">Producto</th><th scope="col">Categoría</th><th scope="col">Precio referencial</th><th scope="col">Stock de ejemplo</th></tr>
+                    <tr><th scope="col">Código</th><th scope="col">Producto</th><th scope="col">Categoría</th><th scope="col">Precio </th><th scope="col">Stock </th></tr>
                 </thead>
                 <tbody>
                     <tr><td>P-001</td><td>Pan de agua x6</td><td>Comida</td><td>$1,20</td><td>25</td></tr>
@@ -48,7 +48,7 @@
                     <tr><td>P-005</td><td>Gaseosa 1,5 L</td><td>Bebidas</td><td>$1,75</td><td>30</td></tr>
                     <tr><td>P-006</td><td>Agua 600 ml</td><td>Bebidas</td><td>$0,50</td><td>60</td></tr>
                     <tr><td>P-007</td><td>Leche entera 1 L</td><td>Bebidas</td><td>$1,10</td><td>20</td></tr>
-                    <tr class="agotado"><td>P-008</td><td>Jugo de naranja</td><td>Bebidas</td><td>$1,25</td><td>0</td></tr>
+                    <tr><td>P-008</td><td>Jugo de naranja</td><td>Bebidas</td><td>$1,25</td><td>0</td></tr>
                     <tr><td>P-009</td><td>Detergente 1 kg</td><td>Limpieza</td><td>$3,40</td><td>12</td></tr>
                     <tr><td>P-010</td><td>Cloro 1 L</td><td>Limpieza</td><td>$1,30</td><td>18</td></tr>
                     <tr><td>P-011</td><td>Papas fritas</td><td>Snacks</td><td>$0,60</td><td>50</td></tr>
@@ -57,24 +57,50 @@
                     <tr><td>P-014</td><td>Jabón de baño</td><td>Aseo personal</td><td>$0,90</td><td>22</td></tr>
                     <tr><td>P-015</td><td>Pasta dental</td><td>Aseo personal</td><td>$1,80</td><td>4</td></tr>
                 </tbody>
-                <tfoot><tr><th colspan="5">Precios y cantidades ilustrativos, no verificados en el establecimiento.</th></tr></tfoot>
-            </table>
-            <h3>Categorías disponibles (lista no ordenada y anidada)</h3>
-            <ul>
-                <li>Comida<ul><li>Pan, arroz y huevos</li><li>Enlatados</li></ul></li>
-                <li>Bebidas<ul><li>Agua y leche</li><li>Gaseosas y jugos</li></ul></li>
-                <li>Limpieza</li><li>Snacks</li><li>Aseo personal</li>
+                <tfoot><tr><th colspan="5">Precios y cantidades </th></tr></tfoot>
+            </table></div>
+            <h3><i class="ti ti-category icono-titulo" aria-hidden="true"></i> Categorías disponibles (lista no ordenada y anidada)</h3>
+            <ul class="categorias">
+                <li><i class="ti ti-bread icono-categoria" aria-hidden="true"></i> Comida<ul><li>Pan, arroz y huevos</li><li>Enlatados</li></ul></li>
+                <li><i class="ti ti-bottle icono-categoria" aria-hidden="true"></i> Bebidas<ul><li>Agua y leche</li><li>Gaseosas y jugos</li></ul></li>
+                <li><i class="ti ti-spray icono-categoria" aria-hidden="true"></i> Limpieza</li><li><i class="ti ti-cookie icono-categoria" aria-hidden="true"></i> Snacks</li><li><i class="ti ti-droplet icono-categoria" aria-hidden="true"></i> Aseo personal</li>
             </ul>
-            <h3>Fotografías de productos</h3>
+            <h3><i class="ti ti-photo icono-titulo" aria-hidden="true"></i> Fotografías de productos</h3>
             <div class="galeria">
-                <img src="imagenes/alimentos.jpg" alt="Productos alimenticios de la tienda">
-                <img src="imagenes/bebidas.jpg" alt="Bebidas del catálogo">
+            <img src="imagenes/alimentos.jpg" alt="Productos alimenticios de la tienda" width="320" height="210">
+            <img src="imagenes/bebidas.jpg" alt="Bebidas del catálogo" width="320" height="210">
+            <img src="imagenes/limpieza-aseo.png" alt="Imagen ilustrativa de artículos de limpieza y aseo personal" width="320" height="210">
             </div>
         </section>
     </main>
-    <footer>
-        <p><strong>Tienda 3 Hermanos</strong> | Proyecto académico de Fundamentos de Sistemas Web.</p>
-        <p><a href="index.html">Volver al inicio ↑</a></p>
+    <hr>
+        <footer class="pie">
+        <div class="pie-contenido">
+            <div class="pie-marca">
+                <h3><img src="imagenes/logo.png" alt=""> Tienda 3 Hermanos</h3>
+                <p>Calidad, confianza y buena atención.</p>
+                <p>Proyecto académico de Fundamentos de Sistemas Web.</p>
+            </div>
+            <div class="pie-enlaces">
+                <h3>Explora</h3>
+                <a href="catalogo.html"><i class="ti ti-basket" aria-hidden="true"></i> Catálogo</a>
+                <a href="promociones.html"><i class="ti ti-discount-2" aria-hidden="true"></i> Promociones</a>
+                <a href="horarios.html"><i class="ti ti-clock-hour-4" aria-hidden="true"></i> Horarios</a>
+            </div>
+            <div class="pie-enlaces">
+                <h3>Contáctanos</h3>
+                <address>Sector La Modelo, calle principal Río Verde, Santo Domingo.</address>
+                <a href="tel:+593997628391"><i class="ti ti-phone" aria-hidden="true"></i> 0997628391</a>
+                <a href="mailto:yeivelezbravo16@gmail.com"><i class="ti ti-mail" aria-hidden="true"></i> Escríbenos por correo</a>
+                <a href="ubicacion.html"><i class="ti ti-map-pin" aria-hidden="true"></i> Cómo llegar</a>
+            </div>
+        </div>
+        <div class="pie-final">
+            <p>&copy; 2026 Tienda 3 Hermanos. Todos los derechos reservados.</p>
+        </div>
     </footer>
+    <a class="boton-flotante" href="index.html" aria-label="Regresar a la página de inicio" title="Regresar al inicio">
+        <i class="ti ti-home" aria-hidden="true"></i> <span>Inicio</span>
+    </a>
 </body>
 </html>

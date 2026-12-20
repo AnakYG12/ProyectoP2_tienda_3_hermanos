@@ -12,38 +12,43 @@
           content="Proyecto académico - Fundamentos de Sistemas Web">
 
     <title>Contacto | Tienda 3 Hermanos</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Outfit:wght@400;500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.46.0/dist/tabler-icons.min.css">
 <link rel="stylesheet" href="css/estilos.css">
-<link rel="stylesheet" href="css/menu.css">
-<link rel="stylesheet" href="css/tablas.css">
-<link rel="stylesheet" href="css/formularios.css">
-<link rel="stylesheet" href="css/multimedia.css">
 </head>
 
 <body>
-    <header>
-        <h1>Tienda 3 Hermanos</h1>
+    <header class="encabezado">
+        <h1 class="logo"><img src="imagenes/logo.png" alt="Logo de Tienda 3 Hermanos"> Tienda 3 Hermanos</h1>
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="boton-menu"><i class="ti ti-menu-2" aria-hidden="true"></i> Menú</label>
 
-        <input type="checkbox" id="menu-toggle" aria-label="Abrir menú">
-        <label for="menu-toggle" class="boton-menu">Menú</label>
+
+        <p>
+            <strong>Tu tienda de confianza</strong>
+        </p>
+
         <nav aria-label="Navegación principal">
-            <a href="index.html">Inicio</a>
-            <a href="nosotros.html">Nosotros</a>
-            <a href="catalogo.html">Catálogo</a>
-            <a href="promociones.html">Promociones</a>
-            <a href="horarios.html">Horarios</a>
-            <a href="ubicacion.html">Ubicación</a>
-            <a href="pedido.html">Realizar pedido</a>
-            <a href="contacto.html" class="actual" aria-current="page">Contacto</a>
-            <a href="multimedia.html">Multimedia</a>
-            <a href="aprendizaje.html">Etiquetas HTML</a>
+            <a href="index.html"><i class="ti ti-building-store icono-menu" aria-hidden="true"></i> Inicio</a> |
+            <a href="nosotros.html"><i class="ti ti-users-group icono-menu" aria-hidden="true"></i> Nosotros</a> |
+            <a href="catalogo.html"><i class="ti ti-basket icono-menu" aria-hidden="true"></i> Catálogo</a> |
+            <a href="promociones.html"><i class="ti ti-discount-2 icono-menu" aria-hidden="true"></i> Promociones</a> |
+            <a href="horarios.html"><i class="ti ti-clock-hour-4 icono-menu" aria-hidden="true"></i> Horarios</a> |
+            <a href="ubicacion.html"><i class="ti ti-map-2 icono-menu" aria-hidden="true"></i> Ubicación</a> |
+            <a href="pedido.html"><i class="ti ti-shopping-cart-plus icono-menu" aria-hidden="true"></i> Realizar pedido</a> |
+            <a href="contacto.html" class="actual"><i class="ti ti-messages icono-menu" aria-hidden="true"></i> Contacto</a> |
+            <a href="multimedia.html"><i class="ti ti-photo-video icono-menu" aria-hidden="true"></i> Multimedia</a> |
+            <a href="aprendizaje.html"><i class="ti ti-book icono-menu" aria-hidden="true"></i> Etiquetas HTML</a>
         </nav>
+
+        <hr>
     </header>
 
     <main>
 
         <section id="contacto">
 
-            <h2>Datos de contacto</h2>
+            <h2><i class="ti ti-address-book icono-titulo" aria-hidden="true"></i> Datos de contacto</h2>
 
             <p>
                 En <strong>Tienda 3 Hermanos</strong>
@@ -66,7 +71,8 @@
 
             <h3>Información general del negocio</h3>
 
-            <table>
+            <div class="tabla-contenedor"><table border="1" cellpadding="10"
+                   cellspacing="0">
 
                 <caption>
                     Tabla 4. Información de contacto
@@ -112,7 +118,7 @@
                         </th>
                         <td>
                             <a href="tel:+593997628391">
-                                0997628391
+                                📞 0997628391
                             </a>
                         </td>
                     </tr>
@@ -125,7 +131,7 @@
                             <a href="https://wa.me/593997628391"
                                target="_blank"
                                rel="noopener noreferrer">
-                                Escribir por WhatsApp
+                                💬 Escribir por WhatsApp
                             </a>
                         </td>
                     </tr>
@@ -136,7 +142,7 @@
                         </th>
                         <td>
                             <a href="mailto:yeivelezbravo16@gmail.com">
-                                yeivelezbravo16@gmail.com
+                                ✉️ yeivelezbravo16@gmail.com
                             </a>
                         </td>
                     </tr>
@@ -153,7 +159,7 @@
 
                 </tbody>
 
-            </table>
+            </table></div>
 
         </section>
 
@@ -162,9 +168,11 @@
         <!-- COMUNICACIÓN DIRECTA -->
         <section id="comunicacion">
 
-            <h2>Comunícate con nosotros</h2>
+            <h2><i class="ti ti-messages icono-titulo" aria-hidden="true"></i> Comunícate con nosotros</h2>
 
-            <h3>Atención telefónica</h3>
+            <div class="contenedor-tarjetas">
+                <div class="tarjeta">
+            <h3><span class="emoji-original">📞</span> <i class="ti ti-phone-call icono-titulo" aria-hidden="true"></i> Atención telefónica</h3>
 
             <p>
                 Puedes llamarnos para consultar
@@ -173,14 +181,16 @@
             </p>
 
             <p>
-                <a href="tel:+593997628391">
+                <a class="boton" href="tel:+593997628391">
                     <strong>
                         Llamar al 0997628391
                     </strong>
                 </a>
             </p>
 
-            <h3>Atención por WhatsApp</h3>
+                </div>
+                <div class="tarjeta">
+            <h3><span class="emoji-original">💬</span> <i class="ti ti-brand-whatsapp icono-titulo" aria-hidden="true"></i> Atención por WhatsApp</h3>
 
             <p>
                 Realiza consultas sobre productos,
@@ -189,7 +199,7 @@
             </p>
 
             <p>
-                <a href="https://wa.me/593997628391?text=Hola%2C%20quisiera%20consultar%20sobre%20los%20productos%20de%20Tienda%203%20Hermanos"
+                <a class="boton" href="https://wa.me/593997628391?text=Hola%2C%20quisiera%20consultar%20sobre%20los%20productos%20de%20Tienda%203%20Hermanos"
                    target="_blank"
                    rel="noopener noreferrer">
                     <strong>
@@ -198,7 +208,9 @@
                 </a>
             </p>
 
-            <h3>Correo electrónico</h3>
+                </div>
+                <div class="tarjeta">
+            <h3><span class="emoji-original">✉️</span> <i class="ti ti-mail-opened icono-titulo" aria-hidden="true"></i> Correo electrónico</h3>
 
             <p>
                 También puedes escribirnos
@@ -207,13 +219,15 @@
             </p>
 
             <p>
-                <a href="mailto:yeivelezbravo16@gmail.com?subject=Consulta%20Tienda%203%20Hermanos">
+                <a class="boton" href="mailto:yeivelezbravo16@gmail.com?subject=Consulta%20Tienda%203%20Hermanos">
                     <strong>
                         Enviar correo electrónico
                     </strong>
                 </a>
             </p>
 
+            </div>
+            </div>
         </section>
 
         <hr>
@@ -221,7 +235,7 @@
         <!-- UBICACIÓN -->
         <section id="ubicacion">
 
-            <h2>Nuestra ubicación</h2>
+            <h2><span class="emoji-original">📍</span> <i class="ti ti-map-pin icono-titulo" aria-hidden="true"></i> Nuestra ubicación</h2>
 
             <p>
                 Nos encontramos en el
@@ -236,10 +250,10 @@
             </p>
 
             <p>
-                <a href="https://www.google.com/maps?q=Sector+La+Modelo+calle+Rio+Verde+Santo+Domingo+Ecuador"
+                <a class="boton" href="https://www.google.com/maps?q=Sector+La+Modelo+calle+Rio+Verde+Santo+Domingo+Ecuador"
                    target="_blank"
                    rel="noopener noreferrer">
-                    Buscar dirección en Google Maps
+                    📍 Buscar dirección en Google Maps
                 </a>
             </p>
 
@@ -258,9 +272,10 @@
         <!-- HORARIOS -->
         <section id="horarios">
 
-            <h2>Horario de atención</h2>
+            <h2><i class="ti ti-clock-hour-4 icono-titulo" aria-hidden="true"></i> Horario de atención</h2>
 
-            <table>
+            <div class="tabla-contenedor"><table border="1" cellpadding="10"
+                   cellspacing="0">
 
                 <caption>
                     Tabla 5. Horarios de atención
@@ -294,7 +309,7 @@
                     </tr>
                 </tbody>
 
-            </table>
+            </table></div>
 
         </section>
 
@@ -303,7 +318,7 @@
         <!-- FORMULARIO DE OPINIONES -->
         <section id="opiniones">
 
-            <h2>Formulario de opiniones</h2>
+            <h2><i class="ti ti-message-circle icono-titulo" aria-hidden="true"></i> Formulario de opiniones</h2>
 
             <p>
                 Tu opinión es importante
@@ -389,7 +404,7 @@
                     </p>
 
                     <p>
-                        <input class="marca" type="radio"
+                        <input type="radio"
                                id="excelente"
                                name="atencion"
                                value="excelente">
@@ -399,7 +414,7 @@
                     </p>
 
                     <p>
-                        <input class="marca" type="radio"
+                        <input type="radio"
                                id="buena"
                                name="atencion"
                                value="buena">
@@ -409,7 +424,7 @@
                     </p>
 
                     <p>
-                        <input class="marca" type="radio"
+                        <input type="radio"
                                id="regular"
                                name="atencion"
                                value="regular">
@@ -427,7 +442,7 @@
                             id="comentarios"
                             name="comentarios"
                             rows="5"
-                           
+                            cols="45"
                             placeholder="Escribe tu opinión..."
                             required></textarea>
                     </p>
@@ -437,7 +452,7 @@
                 <br>
 
                 <p>
-                    <input class="marca" type="checkbox"
+                    <input type="checkbox"
                            id="acepto"
                            name="acepto"
                            required>
@@ -453,7 +468,7 @@
                         Enviar opinión
                     </button>
 
-                    <button type="reset" class="secundario">
+                    <button type="reset">
                         Limpiar formulario
                     </button>
                 </p>
@@ -471,44 +486,37 @@
         </section>
 
     </main>
-    <footer>
 
-        <h3>Tienda 3 Hermanos</h3>
+    <hr>
 
-        <p>
-            <strong>
-                Calidad, confianza y buena atención.
-            </strong>
-        </p>
-
-        <address>
-            Sector La Modelo, calle principal Río Verde<br>
-            Teléfono:
-            <a href="tel:+593997628391">
-                0997628391
-            </a><br>
-            Correo:
-            <a href="mailto:yeivelezbravo16@gmail.com">
-                yeivelezbravo16@gmail.com
-            </a>
-        </address>
-
-        <p>
-            Proyecto académico de
-            Fundamentos de Sistemas Web.
-        </p>
-
-        <p>
-            <a href="index.html">
-                Volver al inicio ↑
-            </a>
-        </p>
-
-        <p>
-            
-        </p>
-
+        <footer class="pie">
+        <div class="pie-contenido">
+            <div class="pie-marca">
+                <h3><img src="imagenes/logo.png" alt=""> Tienda 3 Hermanos</h3>
+                <p>Calidad, confianza y buena atención.</p>
+                <p>Proyecto académico de Fundamentos de Sistemas Web.</p>
+            </div>
+            <div class="pie-enlaces">
+                <h3>Explora</h3>
+                <a href="catalogo.html"><i class="ti ti-basket" aria-hidden="true"></i> Catálogo</a>
+                <a href="promociones.html"><i class="ti ti-discount-2" aria-hidden="true"></i> Promociones</a>
+                <a href="horarios.html"><i class="ti ti-clock-hour-4" aria-hidden="true"></i> Horarios</a>
+            </div>
+            <div class="pie-enlaces">
+                <h3>Contáctanos</h3>
+                <address>Sector La Modelo, calle principal Río Verde, Santo Domingo.</address>
+                <a href="tel:+593997628391"><i class="ti ti-phone" aria-hidden="true"></i> 0997628391</a>
+                <a href="mailto:yeivelezbravo16@gmail.com"><i class="ti ti-mail" aria-hidden="true"></i> Escríbenos por correo</a>
+                <a href="ubicacion.html"><i class="ti ti-map-pin" aria-hidden="true"></i> Cómo llegar</a>
+            </div>
+        </div>
+        <div class="pie-final">
+            <p>&copy; 2026 Tienda 3 Hermanos. Todos los derechos reservados.</p>
+        </div>
     </footer>
+    <a class="boton-flotante" href="index.html" aria-label="Regresar a la página de inicio" title="Regresar al inicio">
+        <i class="ti ti-home" aria-hidden="true"></i> <span>Inicio</span>
+    </a>
 
 </body>
 </html>

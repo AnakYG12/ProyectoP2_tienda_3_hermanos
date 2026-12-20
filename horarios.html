@@ -6,56 +6,81 @@
 <meta name="description" content="Tienda 3 Hermanos: catálogo, precios, promociones, horarios, ubicación, contacto y formularios.">
 <meta name="author" content="Proyecto académico - Fundamentos de Sistemas Web">
 <title>Horarios | Tienda 3 Hermanos</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Outfit:wght@400;500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.46.0/dist/tabler-icons.min.css">
 <link rel="stylesheet" href="css/estilos.css">
-<link rel="stylesheet" href="css/menu.css">
-<link rel="stylesheet" href="css/tablas.css">
-<link rel="stylesheet" href="css/formularios.css">
-<link rel="stylesheet" href="css/multimedia.css">
 </head>
 <body>
-    <header>
-        <h1>Tienda 3 Hermanos</h1>
-        <input type="checkbox" id="menu-toggle" aria-label="Abrir menú">
-        <label for="menu-toggle" class="boton-menu">Menú</label>
+    <header class="encabezado">
+        <h1 class="logo"><img src="imagenes/logo.png" alt="Logo de Tienda 3 Hermanos"> Tienda 3 Hermanos</h1>
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="boton-menu"><i class="ti ti-menu-2" aria-hidden="true"></i> Menú</label>
+
         <nav aria-label="Navegación principal">
-            <a href="index.html">Inicio</a>
-            <a href="nosotros.html">Nosotros</a>
-            <a href="catalogo.html">Catálogo</a>
-            <a href="promociones.html">Promociones</a>
-            <a href="horarios.html" class="actual" aria-current="page">Horarios</a>
-            <a href="ubicacion.html">Ubicación</a>
-            <a href="pedido.html">Realizar pedido</a>
-            <a href="contacto.html">Contacto</a>
-            <a href="multimedia.html">Multimedia</a>
-            <a href="aprendizaje.html">Etiquetas HTML</a>
+            <a href="index.html"><i class="ti ti-building-store icono-menu" aria-hidden="true"></i> Inicio</a> |
+            <a href="nosotros.html"><i class="ti ti-users-group icono-menu" aria-hidden="true"></i> Nosotros</a> |
+            <a href="catalogo.html"><i class="ti ti-basket icono-menu" aria-hidden="true"></i> Catálogo</a> |
+            <a href="promociones.html"><i class="ti ti-discount-2 icono-menu" aria-hidden="true"></i> Promociones</a> |
+            <a href="horarios.html" class="actual"><i class="ti ti-clock-hour-4 icono-menu" aria-hidden="true"></i> Horarios</a> |
+            <a href="ubicacion.html"><i class="ti ti-map-2 icono-menu" aria-hidden="true"></i> Ubicación</a> |
+            <a href="pedido.html"><i class="ti ti-shopping-cart-plus icono-menu" aria-hidden="true"></i> Realizar pedido</a> |
+            <a href="contacto.html"><i class="ti ti-messages icono-menu" aria-hidden="true"></i> Contacto</a> |
+            <a href="multimedia.html"><i class="ti ti-photo-video icono-menu" aria-hidden="true"></i> Multimedia</a> |
+            <a href="aprendizaje.html"><i class="ti ti-book icono-menu" aria-hidden="true"></i> Etiquetas HTML</a>
         </nav>
+        <hr>
     </header>
 
     <main>
         <section id="horarios">
-            <h2>Horarios de atención</h2>
-            <p>Los horarios reales están pendientes de confirmación.</p>
-            <table>
+            <h2><i class="ti ti-clock-hour-4 icono-titulo" aria-hidden="true"></i> Horarios de atención</h2>
+            <p>Horarios fijos.</p>
+            <div class="tabla-contenedor"><table border="1" cellpadding="8">
                 <caption>Tabla 3. Horarios del establecimiento</caption>
                 <tr><th scope="col">Día</th><th scope="col">Horario</th></tr>
                 <tr><td>Lunes a viernes</td><td>7:00 a.m. - 21:00 p.m.</td></tr>
                 <tr><td>Sábado</td><td>7:00 a.m. - 21:00 p.m</td></tr>
                 <tr><td>Domingo y feriados</td><td>7:00 a.m. - 21:00 p.m</td></tr>
-            </table>
-            <h3>Cómo comprar (lista ordenada)</h3>
+            </table></div>
+            <h3><i class="ti ti-shopping-bag icono-titulo" aria-hidden="true"></i> Cómo comprar </h3>
             <ol>
                 <li>Revisar los productos del catálogo.</li>
                 <li>Consultar la disponibilidad y el precio vigente.</li>
                 <li>Comunicar el pedido a la tienda.</li>
                 <li>Confirmar cómo se realizará el pago y la entrega.</li>
             </ol>
-            <h3>Pasos de atención (lista con letras)</h3>
+            <h3>Pasos de atención</h3>
             <ol type="A"><li>Consulta</li><li>Confirmación</li><li>Entrega</li></ol>
         </section>
     </main>
-    <footer>
-        <p><strong>Tienda 3 Hermanos</strong> | Proyecto académico de Fundamentos de Sistemas Web.</p>
-        <p><a href="index.html">Volver al inicio ↑</a></p>
+    <hr>
+        <footer class="pie">
+        <div class="pie-contenido">
+            <div class="pie-marca">
+                <h3><img src="imagenes/logo.png" alt=""> Tienda 3 Hermanos</h3>
+                <p>Calidad, confianza y buena atención.</p>
+                <p>Proyecto académico de Fundamentos de Sistemas Web.</p>
+            </div>
+            <div class="pie-enlaces">
+                <h3>Explora</h3>
+                <a href="catalogo.html"><i class="ti ti-basket" aria-hidden="true"></i> Catálogo</a>
+                <a href="promociones.html"><i class="ti ti-discount-2" aria-hidden="true"></i> Promociones</a>
+                <a href="horarios.html"><i class="ti ti-clock-hour-4" aria-hidden="true"></i> Horarios</a>
+            </div>
+            <div class="pie-enlaces">
+                <h3>Contáctanos</h3>
+                <address>Sector La Modelo, calle principal Río Verde, Santo Domingo.</address>
+                <a href="tel:+593997628391"><i class="ti ti-phone" aria-hidden="true"></i> 0997628391</a>
+                <a href="mailto:yeivelezbravo16@gmail.com"><i class="ti ti-mail" aria-hidden="true"></i> Escríbenos por correo</a>
+                <a href="ubicacion.html"><i class="ti ti-map-pin" aria-hidden="true"></i> Cómo llegar</a>
+            </div>
+        </div>
+        <div class="pie-final">
+            <p>&copy; 2026 Tienda 3 Hermanos. Todos los derechos reservados.</p>
+        </div>
     </footer>
+    <a class="boton-flotante" href="index.html" aria-label="Regresar a la página de inicio" title="Regresar al inicio">
+        <i class="ti ti-home" aria-hidden="true"></i> <span>Inicio</span>
+    </a>
 </body>
 </html>

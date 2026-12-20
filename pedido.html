@@ -6,46 +6,46 @@
 <meta name="description" content="Tienda 3 Hermanos: catálogo, precios, promociones, horarios, ubicación, contacto y formularios.">
 <meta name="author" content="Proyecto académico - Fundamentos de Sistemas Web">
 <title>Realizar pedido | Tienda 3 Hermanos</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Outfit:wght@400;500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.46.0/dist/tabler-icons.min.css">
 <link rel="stylesheet" href="css/estilos.css">
-<link rel="stylesheet" href="css/menu.css">
-<link rel="stylesheet" href="css/tablas.css">
-<link rel="stylesheet" href="css/formularios.css">
-<link rel="stylesheet" href="css/multimedia.css">
 </head>
 <body>
     <!-- SITIO ACADÉMICO: únicamente HTML5, sin CSS ni JavaScript. -->
-    <header>
-        <h1>Tienda 3 Hermanos</h1>
-        <input type="checkbox" id="menu-toggle" aria-label="Abrir menú">
-        <label for="menu-toggle" class="boton-menu">Menú</label>
+    <header class="encabezado">
+        <h1 class="logo"><img src="imagenes/logo.png" alt="Logo de Tienda 3 Hermanos"> Tienda 3 Hermanos</h1>
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="boton-menu"><i class="ti ti-menu-2" aria-hidden="true"></i> Menú</label>
+
         <nav aria-label="Navegación principal">
-            <a href="index.html">Inicio</a>
-            <a href="nosotros.html">Nosotros</a>
-            <a href="catalogo.html">Catálogo</a>
-            <a href="promociones.html">Promociones</a>
-            <a href="horarios.html">Horarios</a>
-            <a href="ubicacion.html">Ubicación</a>
-            <a href="pedido.html" class="actual" aria-current="page">Realizar pedido</a>
-            <a href="contacto.html">Contacto</a>
-            <a href="multimedia.html">Multimedia</a>
-            <a href="aprendizaje.html">Etiquetas HTML</a>
+            <a href="index.html"><i class="ti ti-building-store icono-menu" aria-hidden="true"></i> Inicio</a> |
+            <a href="nosotros.html"><i class="ti ti-users-group icono-menu" aria-hidden="true"></i> Nosotros</a> |
+            <a href="catalogo.html"><i class="ti ti-basket icono-menu" aria-hidden="true"></i> Catálogo</a> |
+            <a href="promociones.html"><i class="ti ti-discount-2 icono-menu" aria-hidden="true"></i> Promociones</a> |
+            <a href="horarios.html"><i class="ti ti-clock-hour-4 icono-menu" aria-hidden="true"></i> Horarios</a> |
+            <a href="ubicacion.html"><i class="ti ti-map-2 icono-menu" aria-hidden="true"></i> Ubicación</a> |
+            <a href="pedido.html" class="actual"><i class="ti ti-shopping-cart-plus icono-menu" aria-hidden="true"></i> Realizar pedido</a> |
+            <a href="contacto.html"><i class="ti ti-messages icono-menu" aria-hidden="true"></i> Contacto</a> |
+            <a href="multimedia.html"><i class="ti ti-photo-video icono-menu" aria-hidden="true"></i> Multimedia</a> |
+            <a href="aprendizaje.html"><i class="ti ti-book icono-menu" aria-hidden="true"></i> Etiquetas HTML</a>
         </nav>
+        <hr>
     </header>
 
     <main>
         <section id="pedido">
-            <h2>Formulario de consulta de pedido</h2>
-            <p><strong>Aviso:</strong> este formulario sirve para practicar HTML. No envía información a la tienda ni registra ventas porque no hay servidor de procesamiento.</p>
+            <h2><i class="ti ti-shopping-cart-plus icono-titulo" aria-hidden="true"></i> Formulario de consulta de pedido</h2>
+            <p><strong>Aviso:</strong>Llenar todos los campos.</p>
             <form action="#pedido" method="get">
-                <fieldset>
+                <fieldset class="campos">
                     <legend>1. Datos del cliente</legend>
                     <p><label for="nombre">Nombres y apellidos:</label><br><input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" maxlength="80" required autocomplete="name"></p>
                     <p><label for="email">Correo electrónico:</label><br><input type="email" id="email" name="email" placeholder="cliente@ejemplo.com" required autocomplete="email"></p>
                     <p><label for="telefono">Número de teléfono:</label><br><input type="tel" id="telefono" name="telefono" placeholder="09XXXXXXXX" pattern="[0-9]{10}" title="Escribe 10 dígitos numéricos" required autocomplete="tel"></p>
                     <p><label for="clave">Contraseña de ejemplo (no introduzcas una real):</label><br><input type="password" id="clave" name="clave_demo" minlength="6" maxlength="20" autocomplete="off"></p>
-                    <p><label for="direccion">Dirección de entrega (si aplica):</label><br><input type="text" id="direccion" name="direccion" placeholder="Barrio, calle y referencia"></p>
+                    <p><label for="direccion">Dirección de entrega (si aplica):</label><br><input type="text" id="direccion" name="direccion" placeholder="Barrio, calle y referencia" size="45"></p>
                 </fieldset>
-                <fieldset>
+                <fieldset class="campos">
                     <legend>2. Selección de productos</legend>
                     <p><label for="producto">Producto:</label><br>
                         <select id="producto" name="producto" required>
@@ -64,23 +64,48 @@
                 <fieldset>
                     <legend>3. Preferencias de compra</legend>
                     <p>Modalidad de entrega:</p>
-                    <label><input class="marca" type="radio" name="entrega" value="retiro" checked> Retiro en la tienda</label><br>
-                    <label><input class="marca" type="radio" name="entrega" value="domicilio"> Domicilio (sujeto a disponibilidad)</label>
+                    <label><input type="radio" name="entrega" value="retiro" checked> Retiro en la tienda</label><br>
+                    <label><input type="radio" name="entrega" value="domicilio"> Domicilio (sujeto a disponibilidad)</label>
                     <p>Categorías de interés:</p>
-                    <label><input class="marca" type="checkbox" name="interes" value="comida"> Comida</label><br>
-                    <label><input class="marca" type="checkbox" name="interes" value="bebidas"> Bebidas</label><br>
-                    <label><input class="marca" type="checkbox" name="interes" value="limpieza"> Limpieza</label><br>
-                    <label><input class="marca" type="checkbox" name="interes" value="aseo"> Aseo personal</label>
-                    <p><label for="observaciones">Observaciones adicionales:</label><br><textarea id="observaciones" name="observaciones" rows="5" maxlength="500" placeholder="Escribe tus preguntas o indicaciones"></textarea></p>
-                    <p><label><input class="marca" type="checkbox" name="aceptacion" value="si" required> Entiendo que es un formulario académico de demostración.</label></p>
+                    <label><input type="checkbox" name="interes" value="comida"> Comida</label><br>
+                    <label><input type="checkbox" name="interes" value="bebidas"> Bebidas</label><br>
+                    <label><input type="checkbox" name="interes" value="limpieza"> Limpieza</label><br>
+                    <label><input type="checkbox" name="interes" value="aseo"> Aseo personal</label>
+                    <p><label for="observaciones">Observaciones adicionales:</label><br><textarea id="observaciones" name="observaciones" rows="5" cols="55" maxlength="500" placeholder="Escribe tus preguntas o indicaciones"></textarea></p>
+                    <p><label><input type="checkbox" name="aceptacion" value="si" required> Confirmar.</label></p>
                 </fieldset>
-                <p><button type="submit">Probar envío GET (solo demostración)</button> <button type="reset" class="secundario">Limpiar formulario</button></p>
+                <p><button type="submit">Probar envío GET (solo demostración)</button> <button type="reset">Limpiar formulario</button></p>
             </form>
         </section>
     </main>
-    <footer>
-        <p><strong>Tienda 3 Hermanos</strong> | Proyecto académico de Fundamentos de Sistemas Web.</p>
-        <p><a href="index.html">Volver al inicio ↑</a></p>
+    <hr>
+        <footer class="pie">
+        <div class="pie-contenido">
+            <div class="pie-marca">
+                <h3><img src="imagenes/logo.png" alt=""> Tienda 3 Hermanos</h3>
+                <p>Calidad, confianza y buena atención.</p>
+                <p>Proyecto académico de Fundamentos de Sistemas Web.</p>
+            </div>
+            <div class="pie-enlaces">
+                <h3>Explora</h3>
+                <a href="catalogo.html"><i class="ti ti-basket" aria-hidden="true"></i> Catálogo</a>
+                <a href="promociones.html"><i class="ti ti-discount-2" aria-hidden="true"></i> Promociones</a>
+                <a href="horarios.html"><i class="ti ti-clock-hour-4" aria-hidden="true"></i> Horarios</a>
+            </div>
+            <div class="pie-enlaces">
+                <h3>Contáctanos</h3>
+                <address>Sector La Modelo, calle principal Río Verde, Santo Domingo.</address>
+                <a href="tel:+593997628391"><i class="ti ti-phone" aria-hidden="true"></i> 0997628391</a>
+                <a href="mailto:yeivelezbravo16@gmail.com"><i class="ti ti-mail" aria-hidden="true"></i> Escríbenos por correo</a>
+                <a href="ubicacion.html"><i class="ti ti-map-pin" aria-hidden="true"></i> Cómo llegar</a>
+            </div>
+        </div>
+        <div class="pie-final">
+            <p>&copy; 2026 Tienda 3 Hermanos. Todos los derechos reservados.</p>
+        </div>
     </footer>
+    <a class="boton-flotante" href="index.html" aria-label="Regresar a la página de inicio" title="Regresar al inicio">
+        <i class="ti ti-home" aria-hidden="true"></i> <span>Inicio</span>
+    </a>
 </body>
 </html>
