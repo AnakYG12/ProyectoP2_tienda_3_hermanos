@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Tienda 3 Hermanos: catálogo, precios, promociones, horarios, ubicación, contacto y formularios.">
+<meta name="author" content="Proyecto académico - Fundamentos de Sistemas Web">
+<title>Multimedia | Tienda 3 Hermanos</title>
+<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/menu.css">
+<link rel="stylesheet" href="css/tablas.css">
+<link rel="stylesheet" href="css/formularios.css">
+<link rel="stylesheet" href="css/multimedia.css">
+</head>
+<body>
+    <!-- SITIO ACADÉMICO: únicamente HTML5, sin CSS ni JavaScript. -->
+    <header>
+        <h1>Tienda 3 Hermanos</h1>
+        <input type="checkbox" id="menu-toggle" aria-label="Abrir menú">
+        <label for="menu-toggle" class="boton-menu">Menú</label>
+        <nav aria-label="Navegación principal">
+            <a href="index.html">Inicio</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="promociones.html">Promociones</a>
+            <a href="horarios.html">Horarios</a>
+            <a href="ubicacion.html">Ubicación</a>
+            <a href="pedido.html">Realizar pedido</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="multimedia.html" class="actual" aria-current="page">Multimedia</a>
+            <a href="aprendizaje.html">Etiquetas HTML</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="multimedia">
+            <h2>Galería multimedia</h2>
+            <h3>Audio de presentación</h3>
+            <audio controls preload="none"><source src="audio/bienvenida_tienda_3_hermanos.mp3" type="audio/mp3"></audio>
+            <h3>Video de la tienda</h3>
+            <video controls poster="imagenes/Portada-tienda.jpg" preload="none"><source src="https://www.youtube.com/watch?v=cAMGSEWTZ9Y&list=PLBqRZEil5xvsw1Gcf3p0b7kCq2Kz7gxEF" type="video/mp4">Tu navegador no admite video HTML5.</video>
+            <h3>Contenido externo mediante iframe</h3>
+            <p>El mapa de la <a href="ubicacion.html">sección Ubicación</a> es un ejemplo de contenido externo incorporado con <code>iframe</code>.</p>
+            <h3>Ruta a recursos externos</h3>
+            <p>Visita el sitio de <a href="https://www.w3.org/" target="_blank" rel="noopener noreferrer">W3C</a> para aprender sobre estándares web.</p>
+        </section>
+    </main>
+    <footer>
+        <p><strong>Tienda 3 Hermanos</strong> | Proyecto académico de Fundamentos de Sistemas Web.</p>
+        <p><a href="index.html">Volver al inicio ↑</a></p>
+    </footer>
+</body>
+</html>

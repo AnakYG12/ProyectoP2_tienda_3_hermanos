@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Tienda 3 Hermanos: catálogo, precios, promociones, horarios, ubicación, contacto y formularios.">
+<meta name="author" content="Proyecto académico - Fundamentos de Sistemas Web">
+<title>Etiquetas HTML | Tienda 3 Hermanos</title>
+<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/menu.css">
+<link rel="stylesheet" href="css/tablas.css">
+<link rel="stylesheet" href="css/formularios.css">
+<link rel="stylesheet" href="css/multimedia.css">
+</head>
+<body>
+    <header>
+        <h1>Tienda 3 Hermanos</h1>
+        <input type="checkbox" id="menu-toggle" aria-label="Abrir menú">
+        <label for="menu-toggle" class="boton-menu">Menú</label>
+        <nav aria-label="Navegación principal">
+            <a href="index.html">Inicio</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="promociones.html">Promociones</a>
+            <a href="horarios.html">Horarios</a>
+            <a href="ubicacion.html">Ubicación</a>
+            <a href="pedido.html">Realizar pedido</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="multimedia.html">Multimedia</a>
+            <a href="aprendizaje.html" class="actual" aria-current="page">Etiquetas HTML</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="aprendizaje">
+            <h2>Etiquetas HTML aplicadas en este proyecto</h2>
+            <p>Se incluyen los principales elementos prácticos tratados en la Unidad 1: estructura, texto, enlaces, imágenes, listas, tablas, audio, video, iframes y formularios.</p>
+            <table>
+                <caption>Tabla 5. Relación de elementos HTML utilizados</caption>
+                <thead><tr><th>Área</th><th>Etiquetas y atributos utilizados</th><th>Aplicación en Tienda 3 Hermanos</th></tr></thead>
+                <tbody>
+                    <tr><td>Estructura</td><td><code>html, head, title, meta, body, header, nav, main, section, footer</code></td><td>Organización del sitio</td></tr>
+                    <tr><td>Encabezados</td><td><code>h1, h2, h3, h4, h5, h6</code></td><td>Títulos jerarquizados</td></tr>
+                    <tr><td>Texto</td><td><code>p, br, hr, strong, em, mark, b, i, u, sub, sup, del, ins</code></td><td>Descripciones y avisos</td></tr>
+                    <tr><td>Enlaces</td><td><code>a, href, id, target</code></td><td>Navegación y recursos externos</td></tr>
+                    <tr><td>Imágenes</td><td><code>img, src, alt, width, height</code></td><td>Fachada y productos</td></tr>
+                    <tr><td>Listas</td><td><code>ul, ol, li, type</code></td><td>Categorías y pasos</td></tr>
+                    <tr><td>Tablas</td><td><code>table, caption, tr, th, td, colspan, rowspan</code></td><td>Catálogo, promociones y contacto</td></tr>
+                    <tr><td>Multimedia</td><td><code>audio, video, source, controls, iframe</code></td><td>Presentación y mapa</td></tr>
+                    <tr><td>Formularios</td><td><code>form, label, input, select, option, textarea, button</code></td><td>Pedido y opinión</td></tr>
+                    <tr><td>Validación</td><td><code>required, minlength, maxlength, min, max, pattern, placeholder</code></td><td>Campos del pedido</td></tr>
+                </tbody>
+            </table>
+            <p><strong>Nota técnica:</strong> Git y GitHub, incluidos al final de las diapositivas, son herramientas de versionamiento, no etiquetas HTML. El repositorio se crea por separado.</p>
+        </section>
+    </main>
+    <footer>
+        <p><strong>Tienda 3 Hermanos</strong> | Proyecto académico de Fundamentos de Sistemas Web.</p>
+        <p>Documento HTML5 con hoja de estilos CSS.</p>
+        <p><a href="index.html">Volver al inicio ↑</a></p>
+    </footer>
+</body>
+</html>

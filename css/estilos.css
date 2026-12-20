@@ -1,0 +1,181 @@
+/* Estilos Tienda 3 Hermanos - Unidad 2 (base) */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #2b2b2b;
+  background-color: #fbf3e4;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.25;
+  color: #7d1612;
+}
+
+h2 {
+  font-size: clamp(1.5rem, 5vw, 2.2rem);
+  margin-top: 0;
+  border-bottom: 3px solid #e9b44c;
+  padding-bottom: 0.4rem;
+}
+
+h4, h5, h6 {
+  font-size: 1.1rem;
+  margin-bottom: 0.4rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+  margin-top: 1.8rem;
+}
+
+p, li {
+  max-width: 70ch;
+}
+
+a {
+  color: #a8201a;
+}
+
+a:hover {
+  color: #7d1612;
+  text-decoration: none;
+}
+
+a:focus, button:focus, input:focus, select:focus, textarea:focus {
+  outline: 3px solid #e9b44c;
+  outline-offset: 2px;
+}
+
+img, iframe, video {
+  max-width: 100%;
+  height: auto;
+}
+
+main hr {
+  display: none;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #d9c9a8;
+  margin: 2rem 0;
+}
+
+mark {
+  background-color: #f7dd9a;
+  padding: 0 0.25rem;
+}
+
+code {
+  background-color: #f1e6cf;
+  padding: 0.1rem 0.3rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  }
+
+header {
+  background-color: #a8201a;
+  color: #ffffff;
+  padding: 0.6rem 1rem;
+  border-bottom: 4px solid #e9b44c;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.4rem;
+  color: #ffffff;
+}
+
+#menu-toggle,
+.boton-menu {
+  display: none;
+}
+
+header nav {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 0.6rem;
+}
+
+header nav a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0.5rem 0.6rem;
+}
+
+main {
+  padding: 1.2rem 1rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+main section {
+  background-color: #ffffff;
+  border: 1px solid #d9c9a8;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 1.2rem;
+}
+
+figure {
+  margin: 1rem 0;
+}
+
+figcaption {
+  font-size: 0.9rem;
+  color: #5a5a5a;
+  margin-top: 0.4rem;
+}
+
+footer {
+  background-color: #2b2b2b;
+  color: #f1e6cf;
+  padding: 1.2rem 1rem;
+  font-size: 0.9rem;
+}
+
+footer a {
+  color: #f7dd9a;
+}
+
+footer h3 {
+  color: #ffffff;
+  margin-top: 0;
+}
+
+footer address {
+  background-color: transparent;
+  border-left: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+figure img {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 8px;
+  border: 3px solid #e9b44c;
+}
+
+/* tablet */
+@media (min-width: 768px) {
+  main {
+    padding: 2rem;
+  }
+
+  main section {
+    padding: 1.5rem;
+  }
+
+  footer {
+    padding: 1.5rem 2rem;
+  }
+}
