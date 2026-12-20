@@ -1,1 +1,120 @@
-/* Pendiente: este archivo se completa en otra rama. */
+/* Menú y encabezado - Unidad 2 (Mobile First) */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+#menu-toggle {
+  display: block;
+  position: absolute;
+  top: 0.9rem;
+  right: 1rem;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.boton-menu {
+  display: block;
+  position: absolute;
+  top: 0.55rem;
+  right: 1rem;
+  padding: 0.4rem 0.9rem;
+  border: 2px solid #ffffff;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.boton-menu:hover {
+  background-color: #7d1612;
+}
+
+#menu-toggle:focus + .boton-menu {
+  outline: 3px solid #e9b44c;
+}
+
+header nav {
+  display: none;
+  margin-top: 0.6rem;
+}
+
+#menu-toggle:checked ~ nav {
+  display: flex;
+  flex-direction: column;
+}
+
+header nav a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0.7rem 0.5rem;
+  border-top: 1px solid #c4524c;
+}
+
+header nav a:hover {
+  background-color: #7d1612;
+}
+
+header nav a.actual {
+  background-color: #e9b44c;
+  color: #2b2b2b;
+  font-weight: bold;
+}
+
+/* tablet */
+@media (min-width: 768px) {
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.6rem 2rem;
+  }
+
+  header h1 {
+    font-size: 1.7rem;
+  }
+
+  .boton-menu {
+    display: none;
+  }
+
+  header nav,
+  #menu-toggle:checked ~ nav {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 0;
+    width: 100%;
+  }
+
+  header nav a {
+    border-top: 0;
+    border-radius: 6px;
+    padding: 0.5rem 0.7rem;
+    font-size: 0.95rem;
+  }
+}
+
+/* computadora */
+@media (min-width: 1024px) {
+  header {
+    flex-wrap: nowrap;
+    padding: 0.6rem 3rem;
+  }
+
+  header nav,
+  #menu-toggle:checked ~ nav {
+    width: auto;
+    justify-content: flex-end;
+    flex-wrap: nowrap;
+  }
+
+  header nav a {
+    padding: 0.5rem 0.55rem;
+    font-size: 0.88rem;
+  }
+}

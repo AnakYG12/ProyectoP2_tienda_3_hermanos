@@ -1,1 +1,136 @@
-/* Pendiente: este archivo se completa en otra rama. */
+/* Portada, tablas y galería - Unidad 2 (Mobile First) */
+
+.portada {
+  background-image: url("../imagenes/alimentos.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 1rem;
+}
+
+.portada-texto {
+  background-color: rgba(255, 255, 255, 0.92);
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.portada-texto .lema {
+  font-size: 1.15rem;
+  margin-bottom: 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+  margin: 1rem 0;
+}
+
+caption {
+  font-weight: bold;
+  text-align: left;
+  padding-bottom: 0.5rem;
+  color: #7d1612;
+}
+
+th, td {
+  border: 1px solid #d9c9a8;
+  padding: 0.35rem;
+  text-align: left;
+  }
+
+thead th {
+  font-size: 0.8rem;
+  background-color: #7d1612;
+  color: #ffffff;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #fbf3e4;
+}
+
+tbody tr:hover {
+  background-color: #f7dd9a;
+}
+
+tfoot th {
+  background-color: #f1e6cf;
+  color: #2b2b2b;
+  font-weight: normal;
+  font-style: italic;
+}
+
+#catalogo thead th:nth-child(1),
+#catalogo tbody td:nth-child(1) {
+  display: none;
+}
+
+#aprendizaje thead th:nth-child(3),
+#aprendizaje tbody td:nth-child(3) {
+  display: none;
+}
+
+tr.agotado td {
+  color: #a8201a;
+  font-weight: bold;
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.galeria img {
+  width: 100%;
+  border-radius: 8px;
+  border: 3px solid #e9b44c;
+}
+
+/* tablet */
+@media (min-width: 768px) {
+  .portada {
+    padding: 3rem 2rem;
+  }
+
+  .portada-texto {
+    max-width: 600px;
+    padding: 1.5rem;
+  }
+
+  #aprendizaje thead th:nth-child(3),
+  #aprendizaje tbody td:nth-child(3) {
+    display: table-cell;
+  }
+
+  #catalogo thead th:nth-child(1),
+  #catalogo tbody td:nth-child(1) {
+    display: table-cell;
+  }
+
+  table {
+    font-size: 0.95rem;
+  }
+
+  th, td {
+    padding: 0.6rem 0.8rem;
+  }
+
+  thead th {
+    font-size: inherit;
+  }
+
+  .galeria {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* computadora */
+@media (min-width: 1024px) {
+  .portada {
+    padding: 5rem 3rem;
+  }
+
+  table {
+    font-size: 1rem;
+  }
+}
