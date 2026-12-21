@@ -1,90 +1,110 @@
-<!DOCTYPE html>
-<html lang="es">
+<!doctype html>
+<html lang="es-EC">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Tienda 3 Hermanos: catálogo, precios, promociones, horarios, ubicación, contacto y formularios.">
-<meta name="author" content="Proyecto académico - Fundamentos de Sistemas Web">
-<title>Promociones | Tienda 3 Hermanos</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Outfit:wght@400;500;600;700;800&amp;display=swap">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.46.0/dist/tabler-icons.min.css">
-<link rel="stylesheet" href="css/estilos.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#386641">
+  <title>Promociones | Tienda 3 Hermanos</title>
+  <meta name="description" content="Promociones de Tienda 3 Hermanos. Compras en el sector La Modelo, Santo Domingo.">
+  <link rel="icon" href="imagenes/logo.png">
+  <link rel="stylesheet" href="css/recursos.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/productos.css">
+  <link rel="stylesheet" href="css/catalogo.css">
 </head>
-<body>
-    <header class="encabezado">
-        <h1 class="logo"><img src="imagenes/logo.png" alt="Logo de Tienda 3 Hermanos"> Tienda 3 Hermanos</h1>
-        <input type="checkbox" id="menu-toggle">
-        <label for="menu-toggle" class="boton-menu"><i class="ti ti-menu-2" aria-hidden="true"></i> Menú</label>
+<body data-page="promociones">
+<a href="#contenido" class="skip">Saltar al contenido</a>
+<header>
+  <div class="wrap bar">
+    <a href="index.html" class="brand"><i class="ti ti-shopping-bag" aria-hidden="true"></i><span>3 Hermanos<small>Tienda de barrio</small></span></a>
+    <a class="cart" href="pedido.html" aria-label="Mi pedido"><i class="ti ti-shopping-cart" aria-hidden="true"></i><span>Mi pedido</span></a>
+    </div>
+  <details class="mobile wrap"><summary class="toggle" aria-label="Menú principal"><i class="ti ti-menu-2" aria-hidden="true"></i></summary><nav aria-label="Secciones"><a href="index.html">Inicio</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="promociones.html" aria-current="page">Promociones</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="horarios.html">Horarios</a>
+        <a href="ubicacion.html">Ubicación</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="multimedia.html">Galería</a></nav></details>
+  <nav id="nav" aria-label="Navegación principal"><div class="wrap"><a href="index.html">Inicio</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="promociones.html" aria-current="page">Promociones</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="horarios.html">Horarios</a>
+        <a href="ubicacion.html">Ubicación</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="multimedia.html">Galería</a></div></nav>
+</header>
+<main class="wrap" id="contenido" tabindex="-1">
 
-        <nav aria-label="Navegación principal">
-            <a href="index.html"><i class="ti ti-building-store icono-menu" aria-hidden="true"></i> Inicio</a> |
-            <a href="nosotros.html"><i class="ti ti-users-group icono-menu" aria-hidden="true"></i> Nosotros</a> |
-            <a href="catalogo.html"><i class="ti ti-basket icono-menu" aria-hidden="true"></i> Catálogo</a> |
-            <a href="promociones.html" class="actual"><i class="ti ti-discount-2 icono-menu" aria-hidden="true"></i> Promociones</a> |
-            <a href="horarios.html"><i class="ti ti-clock-hour-4 icono-menu" aria-hidden="true"></i> Horarios</a> |
-            <a href="ubicacion.html"><i class="ti ti-map-2 icono-menu" aria-hidden="true"></i> Ubicación</a> |
-            <a href="pedido.html"><i class="ti ti-shopping-cart-plus icono-menu" aria-hidden="true"></i> Realizar pedido</a> |
-            <a href="contacto.html"><i class="ti ti-messages icono-menu" aria-hidden="true"></i> Contacto</a> |
-            <a href="multimedia.html"><i class="ti ti-photo-video icono-menu" aria-hidden="true"></i> Multimedia</a> |
-            <a href="aprendizaje.html"><i class="ti ti-book icono-menu" aria-hidden="true"></i> Etiquetas HTML</a>
-        </nav>
-        <hr>
-    </header>
+<section class="lead"><h1>Promociones</h1><p>Los precios rebajados ya se aplican en Mi pedido.</p></section><nav class="chips" aria-label="Categorías"><a id="todo" href="#todo" data-cat="todo">Todo</a><a data-cat="comida" id="comida" href="#comida"><i class="ti ti-bread" aria-hidden="true"></i> Comida</a><a data-cat="bebidas" id="bebidas" href="#bebidas"><i class="ti ti-bottle" aria-hidden="true"></i> Bebidas</a><a data-cat="limpieza" id="limpieza" href="#limpieza"><i class="ti ti-spray" aria-hidden="true"></i> Limpieza</a><a data-cat="snacks" id="snacks" href="#snacks"><i class="ti ti-cookie" aria-hidden="true"></i> Snacks</a><a data-cat="aseo" id="aseo" href="#aseo"><i class="ti ti-droplet" aria-hidden="true"></i> Aseo personal</a></nav>
+<fieldset class="sort"><legend>Ordenar por</legend><label><input type="radio" name="orden" id="grupo" checked>Categoría</label><label><input type="radio" name="orden" id="asc" >Menor precio</label><label><input type="radio" name="orden" id="desc" >Mayor precio</label><label><input type="radio" name="orden" id="az" >A a Z</label></fieldset>
+<div class="grid" id="results"><article class="product comida p-pan">
+ <div class="photo"><span class="badge">−12 %</span><img src="imagenes/productos/pan.webp" alt="" loading="lazy"></div>
+ <div class="info"><small>Comida</small><h3>Pan de agua × 6</h3>
+ <p class="price">$1,05 <del>$1,20</del></p><p class="stock">Disponible</p><a class="btn" href="pedido.html#pan" aria-label="Pedir Pan de agua × 6">Pedir</a></div>
+</article>
+<article class="product comida p-arroz">
+ <div class="photo"><span class="badge">−11 %</span><img src="imagenes/productos/arroz.webp" alt="" loading="lazy"></div>
+ <div class="info"><small>Comida</small><h3>Arroz 1 kg</h3>
+ <p class="price">$1,20 <del>$1,35</del></p><p class="stock">Disponible</p><a class="btn" href="pedido.html#arroz" aria-label="Pedir Arroz 1 kg">Pedir</a></div>
+</article>
+<article class="product comida p-huevos">
+ <div class="photo"><span class="badge">−11 %</span><img src="imagenes/productos/huevos.webp" alt="" loading="lazy"></div>
+ <div class="info"><small>Comida</small><h3>Huevos × 12</h3>
+ <p class="price">$2,50 <del>$2,80</del></p><p class="stock">Disponible</p><a class="btn" href="pedido.html#huevos" aria-label="Pedir Huevos × 12">Pedir</a></div>
+</article>
+<article class="product bebidas p-gaseosa">
+ <div class="photo"><span class="badge">−14 %</span><img src="imagenes/productos/gaseosa.webp" alt="" loading="lazy"></div>
+ <div class="info"><small>Bebidas</small><h3>Gaseosa 1,5 L</h3>
+ <p class="price">$1,50 <del>$1,75</del></p><p class="stock">Disponible</p><a class="btn" href="pedido.html#gaseosa" aria-label="Pedir Gaseosa 1,5 L">Pedir</a></div>
+</article>
+<article class="product bebidas p-agua">
+ <div class="photo"><span class="badge">−20 %</span><img src="imagenes/productos/agua.webp" alt="" loading="lazy"></div>
+ <div class="info"><small>Bebidas</small><h3>Agua 600 ml</h3>
+ <p class="price">$0,40 <del>$0,50</del></p><p class="stock">Disponible</p><a class="btn" href="pedido.html#agua" aria-label="Pedir Agua 600 ml">Pedir</a></div>
+</article>
+<article class="product limpieza p-detergente">
+ <div class="photo"><span class="badge">−13 %</span><img src="imagenes/productos/detergente.webp" alt="" loading="lazy"></div>
+ <div class="info"><small>Limpieza</small><h3>Detergente 1 kg</h3>
+ <p class="price">$2,95 <del>$3,40</del></p><p class="stock">Disponible</p><a class="btn" href="pedido.html#detergente" aria-label="Pedir Detergente 1 kg">Pedir</a></div>
+</article>
+<article class="product limpieza p-cloro">
+ <div class="photo"><span class="badge">−15 %</span><img src="imagenes/productos/cloro.webp" alt="" loading="lazy"></div>
+ <div class="info"><small>Limpieza</small><h3>Cloro 1 L</h3>
+ <p class="price">$1,10 <del>$1,30</del></p><p class="stock">Disponible</p><a class="btn" href="pedido.html#cloro" aria-label="Pedir Cloro 1 L">Pedir</a></div>
+</article>
+<article class="product snacks p-papas">
+ <div class="photo"><span class="badge">−17 %</span><img src="imagenes/productos/papas.webp" alt="" loading="lazy"></div>
+ <div class="info"><small>Snacks</small><h3>Papas fritas</h3>
+ <p class="price">$0,50 <del>$0,60</del></p><p class="stock">Disponible</p><a class="btn" href="pedido.html#papas" aria-label="Pedir Papas fritas">Pedir</a></div>
+</article>
+<article class="product snacks p-galletas">
+ <div class="photo"><span class="badge">−18 %</span><img src="imagenes/productos/galletas.webp" alt="" loading="lazy"></div>
+ <div class="info"><small>Snacks</small><h3>Galletas de chocolate</h3>
+ <p class="price">$0,70 <del>$0,85</del></p><p class="stock">Disponible</p><a class="btn" href="pedido.html#galletas" aria-label="Pedir Galletas de chocolate">Pedir</a></div>
+</article>
+<article class="product snacks p-caramelos">
+ <div class="photo"><span class="badge">−12 %</span><img src="imagenes/productos/caramelos.webp" alt="" loading="lazy"></div>
+ <div class="info"><small>Snacks</small><h3>Caramelos × 10</h3>
+ <p class="price">$0,35 <del>$0,40</del></p><p class="stock">Disponible</p><a class="btn" href="pedido.html#caramelos" aria-label="Pedir Caramelos × 10">Pedir</a></div>
+</article>
+<article class="product aseo p-jabon">
+ <div class="photo"><span class="badge">−17 %</span><img src="imagenes/productos/jabon.webp" alt="" loading="lazy"></div>
+ <div class="info"><small>Aseo personal</small><h3>Jabón de baño</h3>
+ <p class="price">$0,75 <del>$0,90</del></p><p class="stock">Disponible</p><a class="btn" href="pedido.html#jabon" aria-label="Pedir Jabón de baño">Pedir</a></div>
+</article>
+<article class="product aseo p-pasta">
+ <div class="photo"><span class="badge">−14 %</span><img src="imagenes/productos/pasta.webp" alt="" loading="lazy"></div>
+ <div class="info"><small>Aseo personal</small><h3>Pasta dental</h3>
+ <p class="price">$1,55 <del>$1,80</del></p><p class="stock">Disponible</p><a class="btn" href="pedido.html#pasta" aria-label="Pedir Pasta dental">Pedir</a></div>
+</article></div></main>
+<footer><div class="wrap foot">
+  <div><a href="index.html" class="brand"><i class="ti ti-shopping-bag" aria-hidden="true"></i><span>3 Hermanos<small>Tienda de barrio</small></span></a><p>Sector La Modelo, calle principal Río Verde.<br>Santo Domingo, Ecuador.</p></div>
+  <div><h2>Visítanos</h2><a href="horarios.html" class="">Todos los días de 07:00 a 21:00</a><a href="ubicacion.html" class="">Cómo llegar</a><a href="nosotros.html" class="">Nuestra tienda</a></div>
+  <div><h2>Atención al cliente</h2><a href="tel:+593997628391">099 762 8391</a><a href="https://wa.me/593997628391">WhatsApp</a><a href="contacto.html" class="">Dejar una opinión</a></div>
+</div><p class="wrap legal">© 2026 Tienda 3 Hermanos · Precios e imágenes de referencia. Confirma las existencias con la tienda.</p></footer>
 
-    <main>
-        <section id="promociones">
-            <h2><i class="ti ti-discount-2 icono-titulo" aria-hidden="true"></i> Promociones y precios especiales</h2>
-            <p><mark>Ofertas :</mark> confirma vigencia y precio con la tienda.</p>
-            <div class="galeria galeria-promociones">
-                <figure class="tarjeta imagen-promocion">
-                    <img src="imagenes/alimentos.jpg" alt="Productos alimenticios">
-                    <figcaption>Alimentos y snacks</figcaption>
-                </figure>
-                <figure class="tarjeta imagen-promocion">
-                    <img src="imagenes/bebidas.jpg" alt="Surtido de bebidas">
-                    <figcaption>Bebidas</figcaption>
-                </figure>
-            </div>
-            <div class="tabla-contenedor"><table border="1" cellpadding="8">
-
-                <thead><tr><th colspan="3">Promociones </th></tr><tr><th>Producto</th><th>Condición</th><th>Precio</th></tr></thead>
-                <tbody>
-                    <tr><th rowspan="2" scope="rowgroup">Pan de agua</th><td>Paquete de 6</td><td>$1,20</td></tr>
-                    <tr><td>Dos paquetes</td><td>$2,40</td></tr>
-                    <tr><td>Agua</td><td>Botella 600 ml</td><td>$0,50</td></tr>
-                    <tr></tr>
-                </tbody>
-            </table></div>
-        </section>
-    </main>
-    <hr>
-        <footer class="pie">
-        <div class="pie-contenido">
-            <div class="pie-marca">
-                <h3><img src="imagenes/logo.png" alt=""> Tienda 3 Hermanos</h3>
-                <p>Calidad, confianza y buena atención.</p>
-                <p>Proyecto académico de Fundamentos de Sistemas Web.</p>
-            </div>
-            <div class="pie-enlaces">
-                <h3>Explora</h3>
-                <a href="catalogo.html"><i class="ti ti-basket" aria-hidden="true"></i> Catálogo</a>
-                <a href="promociones.html"><i class="ti ti-discount-2" aria-hidden="true"></i> Promociones</a>
-                <a href="horarios.html"><i class="ti ti-clock-hour-4" aria-hidden="true"></i> Horarios</a>
-            </div>
-            <div class="pie-enlaces">
-                <h3>Contáctanos</h3>
-                <address>Sector La Modelo, calle principal Río Verde, Santo Domingo.</address>
-                <a href="tel:+593997628391"><i class="ti ti-phone" aria-hidden="true"></i> 0997628391</a>
-                <a href="mailto:yeivelezbravo16@gmail.com"><i class="ti ti-mail" aria-hidden="true"></i> Escríbenos por correo</a>
-                <a href="ubicacion.html"><i class="ti ti-map-pin" aria-hidden="true"></i> Cómo llegar</a>
-            </div>
-        </div>
-        <div class="pie-final">
-            <p>&copy; 2026 Tienda 3 Hermanos. Todos los derechos reservados.</p>
-        </div>
-    </footer>
-    <a class="boton-flotante" href="index.html" aria-label="Regresar a la página de inicio" title="Regresar al inicio">
-        <i class="ti ti-home" aria-hidden="true"></i> <span>Inicio</span>
-    </a>
-</body>
-</html>
+</body></html>

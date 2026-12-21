@@ -1,0 +1,43 @@
+/* Tarjetas de producto, cuadrícula y etiquetas de precio. Parte rama Karen.
+   Tienda 3 Hermanos · Unidad 2 · Mobile First */
+.price {font-family:Outfit,Arial,sans-serif;line-height:1.13;letter-spacing:-.025em}
+.price {display:flex;align-items:center;gap:.55rem}
+.family {margin-bottom:2.4rem}
+.family h2 {display:flex;align-items:center;gap:.85rem;margin-bottom:1rem}
+.family h2::after {content:"";height:1px;flex:1;background:var(--borde)}
+.grid {display:grid;grid-template-columns:minmax(0,1fr);gap:1rem}
+.product {border-radius:1.15rem;border:1px solid var(--borde);background:white;display:flex;flex-direction:column;min-width:0;box-shadow:0 5px 14px #38664108}
+.photo {position:relative;background:#FAF1E4;border-radius:1.15rem 1.15rem 0 0}
+.photo img {width:100%;aspect-ratio:1;object-fit:contain;border-radius:inherit}
+.badge {position:absolute;top:.52rem;left:.52rem;padding:.2rem .5rem;border-radius:1.5rem;background:var(--lima);color:var(--tinta);font-size:.8rem;font-weight:800}
+.info {padding:.82rem;display:flex;flex-direction:column;flex:1}
+.info small {font-weight:700;color:var(--bosque);font-size:.8rem}
+.info h3 {margin:.24rem 0 .7rem}
+.price {margin-top:auto;color:var(--bosque);font-size:1.45rem;font-weight:800;flex-wrap:wrap;gap:.35rem}
+del {font:500 .86rem 'DM Sans',sans-serif;color:#576858}
+.stock {font-size:.86rem;color:#495D4D}
+.stock {margin:.25rem 0 .8rem}
+@media(min-width:360px){
+  .grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:.66rem}
+}
+@media(min-width:768px){
+  .grid {grid-template-columns:repeat(3,minmax(0,1fr));gap:1.15rem}
+  .info {padding:1.15rem}
+  .info h3 {font-size:1.23rem}
+}
+@media(min-width:1024px){
+  .grid {grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+.photo {padding-top:1.4rem}
+.photo img {border-radius:0}
+.badge {top:.35rem;left:.45rem;font-size:.76rem;padding:.16rem .5rem}
+.photo {background:#faefe3}
+.family h2::before {content:"";width:.35rem;height:1em;background:var(--musgo);border-radius:.3rem}
+@media(min-width:1024px){
+  .family .grid:has(> :nth-child(3):last-child) {grid-template-columns:repeat(3,minmax(0,1fr))}
+  .family .grid:has(> :nth-child(2):last-child) {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .family .grid:has(> :nth-child(2):last-child) .product {display:grid;grid-template-columns:44% minmax(0,1fr)}
+  .family .grid:has(> :nth-child(2):last-child) .photo {align-content:center;border-radius:1.15rem 0 0 1.15rem;overflow:hidden}
+  .family .grid:has(> :nth-child(3):last-child) .photo img {max-height:240px}
+}
+.product .btn {width:100%;padding:.55rem}

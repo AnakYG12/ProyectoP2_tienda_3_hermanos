@@ -1,0 +1,22 @@
+/* Páginas informativas: .story, galería y textos largos. Parte rama Karen.
+   Tienda 3 Hermanos · Unidad 2 · Mobile First */
+.big {font-family:Outfit,Arial,sans-serif;line-height:1.13;letter-spacing:-.025em}
+.gallery,.story {display:grid;grid-template-columns:minmax(0,1fr);gap:1rem}
+.story {background:white;padding:1.1rem;border:1px solid var(--borde);border-radius:1rem}
+.story {align-items:center;gap:1.6rem}
+.story>img,.story video,.story iframe,.gallery img {width:100%;border-radius:.8rem;max-height:390px;object-fit:cover}
+.story iframe {height:355px;border:0}
+.story p,.story h2,.story audio {margin-bottom:1rem}
+.story a.btn {margin-bottom:1rem}
+.story li {margin-bottom:.75rem}
+.big {font-size:2rem;color:var(--bosque);font-weight:700}
+.gallery {margin-top:1.3rem}
+@media(min-width:600px){
+  .gallery {grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(min-width:768px){
+  .story {grid-template-columns:repeat(2,minmax(0,1fr));gap:2.3rem;padding:2rem}
+}
+.story a {max-width:100%}
+.story audio {width:100%}
+.story>* {min-width:0}
