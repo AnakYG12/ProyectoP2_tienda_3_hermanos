@@ -1,86 +1,49 @@
-<!DOCTYPE html>
-<html lang="es">
+<!doctype html>
+<html lang="es-EC">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Tienda 3 Hermanos: catálogo, precios, promociones, horarios, ubicación, contacto y formularios.">
-<meta name="author" content="Proyecto académico - Fundamentos de Sistemas Web">
-<title>Horarios | Tienda 3 Hermanos</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Outfit:wght@400;500;600;700;800&amp;display=swap">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.46.0/dist/tabler-icons.min.css">
-<link rel="stylesheet" href="css/estilos.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#386641">
+  <title>Horarios | Tienda 3 Hermanos</title>
+  <meta name="description" content="Horarios de Tienda 3 Hermanos. Compras en el sector La Modelo, Santo Domingo.">
+  <link rel="icon" href="imagenes/logo.png">
+  <link rel="stylesheet" href="css/recursos.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/paginas.css">
 </head>
-<body>
-    <header class="encabezado">
-        <h1 class="logo"><img src="imagenes/logo.png" alt="Logo de Tienda 3 Hermanos"> Tienda 3 Hermanos</h1>
-        <input type="checkbox" id="menu-toggle">
-        <label for="menu-toggle" class="boton-menu"><i class="ti ti-menu-2" aria-hidden="true"></i> Menú</label>
+<body data-page="horarios">
+<a href="#contenido" class="skip">Saltar al contenido</a>
+<header>
+  <div class="wrap bar">
+    <a href="index.html" class="brand"><i class="ti ti-shopping-bag" aria-hidden="true"></i><span>3 Hermanos<small>Tienda de barrio</small></span></a>
+    <a class="cart" href="pedido.html" aria-label="Mi pedido"><i class="ti ti-shopping-cart" aria-hidden="true"></i><span>Mi pedido</span></a>
+    </div>
+  <details class="mobile wrap"><summary class="toggle" aria-label="Menú principal"><i class="ti ti-menu-2" aria-hidden="true"></i></summary><nav aria-label="Secciones"><a href="index.html">Inicio</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="promociones.html">Promociones</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="horarios.html" aria-current="page">Horarios</a>
+        <a href="ubicacion.html">Ubicación</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="multimedia.html">Galería</a></nav></details>
+  <nav id="nav" aria-label="Navegación principal"><div class="wrap"><a href="index.html">Inicio</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="promociones.html">Promociones</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="horarios.html" aria-current="page">Horarios</a>
+        <a href="ubicacion.html">Ubicación</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="multimedia.html">Galería</a></div></nav>
+</header>
+<main class="wrap" id="contenido" tabindex="-1">
 
-        <nav aria-label="Navegación principal">
-            <a href="index.html"><i class="ti ti-building-store icono-menu" aria-hidden="true"></i> Inicio</a> |
-            <a href="nosotros.html"><i class="ti ti-users-group icono-menu" aria-hidden="true"></i> Nosotros</a> |
-            <a href="catalogo.html"><i class="ti ti-basket icono-menu" aria-hidden="true"></i> Catálogo</a> |
-            <a href="promociones.html"><i class="ti ti-discount-2 icono-menu" aria-hidden="true"></i> Promociones</a> |
-            <a href="horarios.html" class="actual"><i class="ti ti-clock-hour-4 icono-menu" aria-hidden="true"></i> Horarios</a> |
-            <a href="ubicacion.html"><i class="ti ti-map-2 icono-menu" aria-hidden="true"></i> Ubicación</a> |
-            <a href="pedido.html"><i class="ti ti-shopping-cart-plus icono-menu" aria-hidden="true"></i> Realizar pedido</a> |
-            <a href="contacto.html"><i class="ti ti-messages icono-menu" aria-hidden="true"></i> Contacto</a> |
-            <a href="multimedia.html"><i class="ti ti-photo-video icono-menu" aria-hidden="true"></i> Multimedia</a> |
-            <a href="aprendizaje.html"><i class="ti ti-book icono-menu" aria-hidden="true"></i> Etiquetas HTML</a>
-        </nav>
-        <hr>
-    </header>
+<section class="lead"><h1>Horarios de atención</h1><p>Hora local de Santo Domingo, Ecuador.</p></section><section class="story"><img src="imagenes/alimentos.webp" alt="Pasillo de alimentos" loading="lazy"><div><h2>De lunes a domingo</h2><p class="big">07:00 a 21:00</p><p>Atendemos también los feriados. Antes de salir, consulta si tu pedido está listo para retirar.</p><div class="actions"><a class="btn" href="https://wa.me/593997628391" target="_blank" rel="noopener"><i class="ti ti-brand-whatsapp" aria-hidden="true"></i> Escribir por WhatsApp</a><a href="ubicacion.html" class="btn light">Cómo llegar</a></div></div></section>
+</main>
+<footer><div class="wrap foot">
+  <div><a href="index.html" class="brand"><i class="ti ti-shopping-bag" aria-hidden="true"></i><span>3 Hermanos<small>Tienda de barrio</small></span></a><p>Sector La Modelo, calle principal Río Verde.<br>Santo Domingo, Ecuador.</p></div>
+  <div><h2>Visítanos</h2><a href="horarios.html" class="">Todos los días de 07:00 a 21:00</a><a href="ubicacion.html" class="">Cómo llegar</a><a href="nosotros.html" class="">Nuestra tienda</a></div>
+  <div><h2>Atención al cliente</h2><a href="tel:+593997628391">099 762 8391</a><a href="https://wa.me/593997628391">WhatsApp</a><a href="contacto.html" class="">Dejar una opinión</a></div>
+</div><p class="wrap legal">© 2026 Tienda 3 Hermanos · Precios e imágenes de referencia. Confirma las existencias con la tienda.</p></footer>
 
-    <main>
-        <section id="horarios">
-            <h2><i class="ti ti-clock-hour-4 icono-titulo" aria-hidden="true"></i> Horarios de atención</h2>
-            <p>Horarios fijos.</p>
-            <div class="tabla-contenedor"><table border="1" cellpadding="8">
-                <caption>Tabla 3. Horarios del establecimiento</caption>
-                <tr><th scope="col">Día</th><th scope="col">Horario</th></tr>
-                <tr><td>Lunes a viernes</td><td>7:00 a.m. - 21:00 p.m.</td></tr>
-                <tr><td>Sábado</td><td>7:00 a.m. - 21:00 p.m</td></tr>
-                <tr><td>Domingo y feriados</td><td>7:00 a.m. - 21:00 p.m</td></tr>
-            </table></div>
-            <h3><i class="ti ti-shopping-bag icono-titulo" aria-hidden="true"></i> Cómo comprar </h3>
-            <ol>
-                <li>Revisar los productos del catálogo.</li>
-                <li>Consultar la disponibilidad y el precio vigente.</li>
-                <li>Comunicar el pedido a la tienda.</li>
-                <li>Confirmar cómo se realizará el pago y la entrega.</li>
-            </ol>
-            <h3>Pasos de atención</h3>
-            <ol type="A"><li>Consulta</li><li>Confirmación</li><li>Entrega</li></ol>
-        </section>
-    </main>
-    <hr>
-        <footer class="pie">
-        <div class="pie-contenido">
-            <div class="pie-marca">
-                <h3><img src="imagenes/logo.png" alt=""> Tienda 3 Hermanos</h3>
-                <p>Calidad, confianza y buena atención.</p>
-                <p>Proyecto académico de Fundamentos de Sistemas Web.</p>
-            </div>
-            <div class="pie-enlaces">
-                <h3>Explora</h3>
-                <a href="catalogo.html"><i class="ti ti-basket" aria-hidden="true"></i> Catálogo</a>
-                <a href="promociones.html"><i class="ti ti-discount-2" aria-hidden="true"></i> Promociones</a>
-                <a href="horarios.html"><i class="ti ti-clock-hour-4" aria-hidden="true"></i> Horarios</a>
-            </div>
-            <div class="pie-enlaces">
-                <h3>Contáctanos</h3>
-                <address>Sector La Modelo, calle principal Río Verde, Santo Domingo.</address>
-                <a href="tel:+593997628391"><i class="ti ti-phone" aria-hidden="true"></i> 0997628391</a>
-                <a href="mailto:yeivelezbravo16@gmail.com"><i class="ti ti-mail" aria-hidden="true"></i> Escríbenos por correo</a>
-                <a href="ubicacion.html"><i class="ti ti-map-pin" aria-hidden="true"></i> Cómo llegar</a>
-            </div>
-        </div>
-        <div class="pie-final">
-            <p>&copy; 2026 Tienda 3 Hermanos. Todos los derechos reservados.</p>
-        </div>
-    </footer>
-    <a class="boton-flotante" href="index.html" aria-label="Regresar a la página de inicio" title="Regresar al inicio">
-        <i class="ti ti-home" aria-hidden="true"></i> <span>Inicio</span>
-    </a>
-</body>
-</html>
+</body></html>
