@@ -1,113 +1,76 @@
-<!DOCTYPE html>
-<html lang="es">
+<!doctype html>
+<html lang="es-EC">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Tienda 3 Hermanos: catálogo, precios, promociones, horarios, ubicación, contacto y formularios.">
-<meta name="author" content="Proyecto académico - Fundamentos de Sistemas Web">
-<title>Inicio | Tienda 3 Hermanos</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Outfit:wght@400;500;600;700;800&amp;display=swap">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.46.0/dist/tabler-icons.min.css">
-<link rel="stylesheet" href="css/estilos.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#386641">
+  <title>Inicio | Tienda 3 Hermanos</title>
+  <meta name="description" content="Inicio de Tienda 3 Hermanos. Compras en el sector La Modelo, Santo Domingo.">
+  <link rel="icon" href="imagenes/logo.png">
+  <link rel="stylesheet" href="css/recursos.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/inicio.css">
+  <link rel="stylesheet" href="css/productos.css">
 </head>
-<body>
-    <header class="encabezado">
-        <h1 class="logo"><img src="imagenes/logo.png" alt="Logo de Tienda 3 Hermanos"> Tienda 3 Hermanos</h1>
-        <input type="checkbox" id="menu-toggle">
-        <label for="menu-toggle" class="boton-menu"><i class="ti ti-menu-2" aria-hidden="true"></i> Menú</label>
+<body data-page="index">
+<a href="#contenido" class="skip">Saltar al contenido</a>
+<header>
+  <div class="wrap bar">
+    <a href="index.html" class="brand"><i class="ti ti-shopping-bag" aria-hidden="true"></i><span>3 Hermanos<small>Tienda de barrio</small></span></a>
+    <a class="cart" href="pedido.html" aria-label="Mi pedido"><i class="ti ti-shopping-cart" aria-hidden="true"></i><span>Mi pedido</span></a>
+    </div>
+  <details class="mobile wrap"><summary class="toggle" aria-label="Menú principal"><i class="ti ti-menu-2" aria-hidden="true"></i></summary><nav aria-label="Secciones"><a href="index.html" aria-current="page">Inicio</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="promociones.html">Promociones</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="horarios.html">Horarios</a>
+        <a href="ubicacion.html">Ubicación</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="multimedia.html">Galería</a></nav></details>
+  <nav id="nav" aria-label="Navegación principal"><div class="wrap"><a href="index.html" aria-current="page">Inicio</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="promociones.html">Promociones</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="horarios.html">Horarios</a>
+        <a href="ubicacion.html">Ubicación</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="multimedia.html">Galería</a></div></nav>
+</header>
+<main class="wrap" id="contenido" tabindex="-1">
 
-        <p><strong>¡Bienvenidos a tu tienda de confianza!</strong></p>
-                <p><em>Alimentos, bebidas, limpieza, snacks y aseo personal en un solo lugar.</em></p>
-        <nav aria-label="Navegación principal">
-            <a href="index.html" class="actual"><i class="ti ti-building-store icono-menu" aria-hidden="true"></i> Inicio</a> |
-            <a href="nosotros.html"><i class="ti ti-users-group icono-menu" aria-hidden="true"></i> Nosotros</a> |
-            <a href="catalogo.html"><i class="ti ti-basket icono-menu" aria-hidden="true"></i> Catálogo</a> |
-            <a href="promociones.html"><i class="ti ti-discount-2 icono-menu" aria-hidden="true"></i> Promociones</a> |
-            <a href="horarios.html"><i class="ti ti-clock-hour-4 icono-menu" aria-hidden="true"></i> Horarios</a> |
-            <a href="ubicacion.html"><i class="ti ti-map-2 icono-menu" aria-hidden="true"></i> Ubicación</a> |
-            <a href="pedido.html"><i class="ti ti-shopping-cart-plus icono-menu" aria-hidden="true"></i> Realizar pedido</a> |
-            <a href="contacto.html"><i class="ti ti-messages icono-menu" aria-hidden="true"></i> Contacto</a> |
-            <a href="multimedia.html"><i class="ti ti-photo-video icono-menu" aria-hidden="true"></i> Multimedia</a> |
-            <a href="aprendizaje.html"><i class="ti ti-book icono-menu" aria-hidden="true"></i> Etiquetas HTML</a>
-        </nav>
-        <hr>
-    </header>
+<section class="hero">
+    <p class="tag"><i class="ti ti-map-pin" aria-hidden="true"></i> La Modelo · Santo Domingo</p>
+    <h1>Tu tienda de barrio,<br>a un clic de casa.</h1>
+    <p>Elige tus productos y consulta tu pedido por WhatsApp. Te atendemos todos los días de 07:00 a 21:00.</p>
+    <div class="actions"><a href="catalogo.html" class="btn lime">Ver catálogo <i class="ti ti-arrow-right" aria-hidden="true"></i></a><a href="promociones.html" class="btn ghost">Ver promociones</a></div>
+</section>
+<section class="home-block"><h2>Compra por categoría</h2><nav class="chips" aria-label="Categorías"><a data-cat="comida" href="catalogo.html#comida"><i class="ti ti-bread" aria-hidden="true"></i> Comida</a><a data-cat="bebidas" href="catalogo.html#bebidas"><i class="ti ti-bottle" aria-hidden="true"></i> Bebidas</a><a data-cat="limpieza" href="catalogo.html#limpieza"><i class="ti ti-spray" aria-hidden="true"></i> Limpieza</a><a data-cat="snacks" href="catalogo.html#snacks"><i class="ti ti-cookie" aria-hidden="true"></i> Snacks</a><a data-cat="aseo" href="catalogo.html#aseo"><i class="ti ti-droplet" aria-hidden="true"></i> Aseo personal</a></nav></section>
+<section class="home-block"><div class="line"><h2>Ofertas destacadas</h2><a href="promociones.html" class="">Ver todas →</a></div><div class="grid" id="featured"><article class="product comida p-pan">
+ <div class="photo"><span class="badge">−12 %</span><img src="imagenes/productos/pan.webp" alt="" loading="lazy"></div>
+ <div class="info"><small>Comida</small><h3>Pan de agua × 6</h3>
+ <p class="price">$1,05 <del>$1,20</del></p><p class="stock">Disponible</p><a class="btn" href="pedido.html#pan" aria-label="Pedir Pan de agua × 6">Pedir</a></div>
+</article>
+<article class="product bebidas p-gaseosa">
+ <div class="photo"><span class="badge">−14 %</span><img src="imagenes/productos/gaseosa.webp" alt="" loading="lazy"></div>
+ <div class="info"><small>Bebidas</small><h3>Gaseosa 1,5 L</h3>
+ <p class="price">$1,50 <del>$1,75</del></p><p class="stock">Disponible</p><a class="btn" href="pedido.html#gaseosa" aria-label="Pedir Gaseosa 1,5 L">Pedir</a></div>
+</article>
+<article class="product limpieza p-detergente">
+ <div class="photo"><span class="badge">−13 %</span><img src="imagenes/productos/detergente.webp" alt="" loading="lazy"></div>
+ <div class="info"><small>Limpieza</small><h3>Detergente 1 kg</h3>
+ <p class="price">$2,95 <del>$3,40</del></p><p class="stock">Disponible</p><a class="btn" href="pedido.html#detergente" aria-label="Pedir Detergente 1 kg">Pedir</a></div>
+</article>
+<article class="product snacks p-galletas">
+ <div class="photo"><span class="badge">−18 %</span><img src="imagenes/productos/galletas.webp" alt="" loading="lazy"></div>
+ <div class="info"><small>Snacks</small><h3>Galletas de chocolate</h3>
+ <p class="price">$0,70 <del>$0,85</del></p><p class="stock">Disponible</p><a class="btn" href="pedido.html#galletas" aria-label="Pedir Galletas de chocolate">Pedir</a></div>
+</article></div></section>
+</main>
+<footer><div class="wrap foot">
+  <div><a href="index.html" class="brand"><i class="ti ti-shopping-bag" aria-hidden="true"></i><span>3 Hermanos<small>Tienda de barrio</small></span></a><p>Sector La Modelo, calle principal Río Verde.<br>Santo Domingo, Ecuador.</p></div>
+  <div><h2>Visítanos</h2><a href="horarios.html" class="">Todos los días de 07:00 a 21:00</a><a href="ubicacion.html" class="">Cómo llegar</a><a href="nosotros.html" class="">Nuestra tienda</a></div>
+  <div><h2>Atención al cliente</h2><a href="tel:+593997628391">099 762 8391</a><a href="https://wa.me/593997628391">WhatsApp</a><a href="contacto.html" class="">Dejar una opinión</a></div>
+</div><p class="wrap legal">© 2026 Tienda 3 Hermanos · Precios e imágenes de referencia. Confirma las existencias con la tienda.</p></footer>
 
-    <main>
-        <section class="inicio" aria-labelledby="bienvenida">
-            <div class="portada">
-            <h2 id="bienvenida">Todo lo que necesitas para tu hogar</h2>
-            <p>En <b>Tienda 3 Hermanos</b> encontrarás productos para el día a día. Nuestro objetivo es ofrecer atención cercana, variedad y precios accesibles.</p>
-            <p><mark>¡Consulta nuestras ofertas de la semana!</mark> Los precios y existencias de esta página son <strong>datos de ejemplo académicos</strong> y deben confirmarse en la tienda.</p>
-            <p>Compra de forma <u>rápida y sencilla</u>. <br>Conoce nuestro catálogo y visítanos.</p>
-                <div class="acciones-portada">
-                    <a class="boton boton-dorado" href="catalogo.html"><i class="ti ti-basket" aria-hidden="true"></i> Ver catálogo</a>
-                    <a class="boton boton-claro" href="promociones.html"><i class="ti ti-discount-2" aria-hidden="true"></i> Ver promociones</a>
-                </div>
-            </div>
-            <div class="seccion-productos">
-                <h2><i class="ti ti-basket" aria-hidden="true"></i> Productos para tu día a día</h2>
-                <div class="contenedor-tarjetas productos-inicio">
-                    <div class="tarjeta tarjeta-producto">
-                        <img src="imagenes/alimentos.jpg" alt="Variedad de alimentos de la tienda">
-                        <div class="detalle-producto">
-                            <h3>Alimentos y snacks</h3>
-                            <p>Conoce opciones para las compras cotidianas.</p>
-                            <a class="boton" href="catalogo.html">Explorar catálogo <i class="ti ti-arrow-right" aria-hidden="true"></i></a>
-                        </div>
-                    </div>
-                    <div class="tarjeta tarjeta-producto">
-                        <img src="imagenes/bebidas.jpg" alt="Variedad de bebidas de la tienda">
-                        <div class="detalle-producto">
-                            <h3>Bebidas</h3>
-                            <p>Agua, jugos, leche y gaseosas para tu día.</p>
-                            <a class="boton" href="catalogo.html">Explorar catálogo <i class="ti ti-arrow-right" aria-hidden="true"></i></a>
-                        </div>
-                    </div>
-                    <div class="tarjeta tarjeta-producto">
-                        <img src="imagenes/limpieza-aseo.png" alt="Imagen ilustrativa de artículos de limpieza y cuidado personal">
-                        <div class="detalle-producto">
-                            <h3>Limpieza y cuidado personal</h3>
-                            <p>Artículos para el hogar y el bienestar diario.</p>
-                            <a class="boton" href="catalogo.html">Explorar catálogo <i class="ti ti-arrow-right" aria-hidden="true"></i></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <figure class="tarjeta fachada">
-                <img src="imagenes/fachada-tienda.jpg" alt="Fotografía de la fachada de Tienda 3 Hermanos; reemplazar con imagen real" width="420" height="280">
-                <figcaption>Fachada del establecimiento</figcaption>
-            </figure>
-        </section>
-    </main>
-    <hr>
-        <footer class="pie">
-        <div class="pie-contenido">
-            <div class="pie-marca">
-                <h3><img src="imagenes/logo.png" alt=""> Tienda 3 Hermanos</h3>
-                <p>Calidad, confianza y buena atención.</p>
-                <p>Proyecto académico de Fundamentos de Sistemas Web.</p>
-            </div>
-            <div class="pie-enlaces">
-                <h3>Explora</h3>
-                <a href="catalogo.html"><i class="ti ti-basket" aria-hidden="true"></i> Catálogo</a>
-                <a href="promociones.html"><i class="ti ti-discount-2" aria-hidden="true"></i> Promociones</a>
-                <a href="horarios.html"><i class="ti ti-clock-hour-4" aria-hidden="true"></i> Horarios</a>
-            </div>
-            <div class="pie-enlaces">
-                <h3>Contáctanos</h3>
-                <address>Sector La Modelo, calle principal Río Verde, Santo Domingo.</address>
-                <a href="tel:+593997628391"><i class="ti ti-phone" aria-hidden="true"></i> 0997628391</a>
-                <a href="mailto:yeivelezbravo16@gmail.com"><i class="ti ti-mail" aria-hidden="true"></i> Escríbenos por correo</a>
-                <a href="ubicacion.html"><i class="ti ti-map-pin" aria-hidden="true"></i> Cómo llegar</a>
-            </div>
-        </div>
-        <div class="pie-final">
-            <p>&copy; 2026 Tienda 3 Hermanos. Todos los derechos reservados.</p>
-        </div>
-    </footer>
-    <a class="boton-flotante" href="index.html" aria-label="Regresar a la página de inicio" title="Regresar al inicio">
-        <i class="ti ti-home" aria-hidden="true"></i> <span>Inicio</span>
-    </a>
-</body>
-</html>
+</body></html>

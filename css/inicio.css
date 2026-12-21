@@ -1,0 +1,22 @@
+/* Página de inicio: hero y bloques de portada. Parte main (base).
+   Tienda 3 Hermanos · Unidad 2 · Mobile First */
+.tag {display:flex;align-items:center;gap:.55rem}
+.hero {background:linear-gradient(90deg,rgba(20,49,30,.94),rgba(27,60,34,.69)),var(--portada) center/cover;color:white;border-radius:1.45rem;padding:1.6rem 1.2rem;display:grid;justify-items:start;gap:1rem}
+.hero h1 {font-size:clamp(2.04rem,5vw,4.4rem);font-weight:700;line-height:1.03}
+.hero p {max-width:29rem}
+.tag {color:var(--champan);font-size:.86rem;font-weight:700;letter-spacing:.02em}
+.home-block {margin-top:2rem}
+.home-block h2,.home-block .line {margin-bottom:1rem}
+.home-block .line h2 {margin:0}
+.home-block .chips a {flex:1 1 auto;background:var(--champan);color:var(--tinta);min-height:54px}
+.home-block .chips a:hover {background:var(--lima)}
+@media(min-width:600px){
+  .hero {padding:2.5rem}
+}
+@media(min-width:768px){
+  .hero {background-image:linear-gradient(90deg,#203F29 0%,rgba(33,63,39,.93) 33%,rgba(33,63,39,.08) 81%),var(--portada);padding:3.25rem}
+  .hero p {max-width:25rem}
+}
+@media(min-width:1024px){
+  .hero {padding:3.8rem}
+}

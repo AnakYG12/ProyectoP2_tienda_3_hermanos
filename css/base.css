@@ -1,0 +1,54 @@
+/* Base: variables, reset, tipografía, botones, formularios, utilidades y accesibilidad. Parte main (base).
+   Tienda 3 Hermanos · Unidad 2 · Mobile First */
+:root {--champan:#DCE8B4; --lima:#A7C957; --musgo:#6A994E; --bosque:#386641; --camel:#B08968;
+  --tinta:#192F21; --suave:#F7F9F2; --borde:#DCE4D7;
+  font: 100%/1.5 'DM Sans',Arial,sans-serif; color:var(--tinta); background:var(--suave);}
+* {box-sizing:border-box}
+body,h1,h2,h3,p {margin:0}
+body {overflow-wrap:anywhere}
+[hidden] {display:none !important}
+a {color:var(--bosque);font-weight:700;text-underline-offset:.2em}
+a:hover {text-decoration-thickness:2px}
+button,input,select,textarea {font:inherit;color:inherit;min-width:0;max-width:100%}
+button,a {touch-action:manipulation}
+button {border:0;cursor:pointer;background:none;padding:0;font-weight:700;min-height:44px}
+button:disabled {opacity:.7;cursor:not-allowed}
+:focus-visible {outline:3px solid var(--bosque);outline-offset:3px;box-shadow:0 0 0 3px white}
+img,video,audio,iframe {display:block;max-width:100%;height:auto}
+.ti {font-size:1.23em;line-height:1;flex:none}
+h1,h2,h3 {font-family:Outfit,Arial,sans-serif;line-height:1.13;letter-spacing:-.025em}
+h1 {font-size:clamp(2rem,4vw,3rem)}
+h2 {font-size:clamp(1.4rem,2.6vw,2rem)}
+h3 {font-size:1.05rem}
+.wrap {width:min(1180px,92%);margin-inline:auto}
+.sr,.skip:not(:focus) {position:absolute;white-space:nowrap;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.skip:focus {display:block;background:white;padding:.8rem}
+.actions,.chips,.line,.btn,.chips a {display:flex;align-items:center;gap:.55rem}
+.light {background:var(--champan);color:var(--tinta)}
+main {padding-block:1rem 3rem;min-height:62vh}
+.actions,.chips,.line {flex-wrap:wrap}
+.actions {margin-top:.35rem;gap:.7rem}
+.btn,.chips a {min-height:44px;border-radius:2rem;justify-content:center;font-weight:700;text-decoration:none}
+.btn {padding:.73rem 1.15rem;background:var(--bosque);color:white;width:fit-content}
+.btn.lime {background:var(--lima);color:var(--tinta)}
+.btn.ghost {border:1px solid var(--champan);background:transparent}
+.btn.light {background:var(--champan);color:var(--tinta)}
+.btn:hover {background:var(--tinta);color:white}
+.lime:hover,.ghost:hover {color:var(--tinta);background:var(--champan)}
+.lead {margin:1rem 0 1.25rem}
+.lead p {margin-top:.55rem;color:#435747;max-width:44rem}
+.chips a {gap:.36rem;padding:.5rem .8rem;background:white;border:1px solid var(--borde);font-size:.9rem}
+.chips a:hover,.chips a[aria-current] {background:var(--bosque);color:white;border-color:var(--bosque)}
+.line {justify-content:space-between}
+select,textarea,input[type=text] {background:white;border:1px solid #75876B;border-radius:.75rem;padding:.55rem .8rem;min-height:44px}
+fieldset {border:none;margin:1.3rem 0 .45rem;padding:0;min-width:0}
+legend,form>label {font-weight:700}
+fieldset label {display:flex;gap:.5rem;align-items:center;min-height:44px}
+input[type=radio] {accent-color:var(--bosque);width:1.1rem;height:1.1rem}
+form>label {display:block;margin-top:1rem}
+textarea,input[type=text] {width:100%;margin:.4rem 0;resize:vertical}
+@media(min-width:768px){
+  .lead {margin-block:1.5rem}
+  .chips a {padding:.62rem 1.15rem;font-size:1rem}
+}
+.chips a:focus-visible,.chips a:hover {text-decoration:underline}
